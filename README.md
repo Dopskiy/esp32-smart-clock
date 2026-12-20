@@ -136,18 +136,30 @@ All enclosure components have been prepared in STL format for 3D printing.
 - [ ] Final enclosure assembly
 - [ ] Final assembled device validation
 
-## Repository Structure
-
-Planned repository organisation:
-
 ```text
 esp32-smart-clock/
 ├── firmware/
-├── hardware/
+│   └── Bunny_Clock/
+│       ├── Bunny_Clock.ino
+│       └── Supporting source files
 ├── enclosure/
-├── images/
-├── documentation/
+│   ├── STL models
+│   ├── STEP models
+│   ├── Python design script
+│   └── Printing documentation
+├── prototype-front.webp
+├── prototype-back.webp
+├── PUBLICATION_NOTES.md
 └── README.md
+```
+
+The repository includes embedded firmware, hardware
+prototype photographs, 3D-printable enclosure models,
+editable STEP models and mechanical design resources.
+
+Personal content has been removed from the public
+firmware version. The modified version has not yet
+been revalidated on physical hardware.
 ```
 
 ## Technical Skills
