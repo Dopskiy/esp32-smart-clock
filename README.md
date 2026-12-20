@@ -18,9 +18,12 @@ The firmware and enclosure design have been completed. The remaining stage is ph
 
 ## Prototype photographs
 
+## Prototype Photographs
+
 | Touchscreen Interface | Hardware Components |
 |---|---|
-| ![Front view](images/prototype-front.webp) | ![Rear view](images/prototype-back.webp) |
+| ![Front view](./prototype-front.webp) | ![Rear view](./prototype-back.webp) |
+
 
 Physical prototype demonstrating the touchscreen
 interface, ESP32-S3 development board and LiPo
