@@ -175,6 +175,131 @@ been revalidated on physical hardware.
 - Technical Troubleshooting
 - Engineering Documentation
 
+
+## Build & Installation
+
+### Hardware Requirements
+
+| Component | Specification |
+|---|---|
+| Development Board | Waveshare ESP32-S3-Touch-LCD-2.8B |
+| Microcontroller | ESP32-S3 |
+| Display | 2.8-inch touchscreen |
+| Flash Memory | 16 MB |
+| Battery | 1200 mAh LiPo |
+| USB Cable | Data transfer and programming |
+| MicroSD Card | Optional, FAT32 formatted |
+
+### Software Requirements
+
+- Arduino IDE
+- ESP32 Arduino Board Support Package
+- LVGL version 8.3.10
+- Compatible `lv_conf.h` configuration file
+- Integrated ESP32 Wi-Fi and system libraries
+
+The required display, touchscreen, RTC, SD card and
+other hardware driver source files are included in
+the firmware directory.
+
+### Arduino IDE Configuration
+
+| Setting | Required Configuration |
+|---|---|
+| Board | Compatible ESP32-S3 target |
+| Flash Size | 16 MB |
+| PSRAM | OPI PSRAM |
+| Application Partition | 3 MB |
+| LVGL Version | 8.3.10 |
+| LV_COLOR_DEPTH | 16 |
+| Erase All Flash | Disabled |
+
+The original ESP32 Arduino Core version and complete
+board configuration have not been recorded.
+Use a compatible configuration for the Waveshare board.
+
+### Installation Instructions
+
+1. Download or clone this repository.
+
+2. Open the following sketch in Arduino IDE:
+
+   `firmware/Bunny_Clock/Bunny_Clock.ino`
+
+3. Install the ESP32 board support package.
+
+4. Install LVGL version 8.3.10.
+
+5. Configure the compatible `lv_conf.h` file
+   with a colour depth of 16 bits.
+
+6. Apply the Arduino IDE configuration listed above.
+
+7. Connect the ESP32-S3 board using a USB data cable.
+
+8. Select the appropriate serial port.
+
+9. Click Verify to compile the firmware.
+
+10. Resolve any dependency or configuration errors.
+
+11. Click Upload to flash the firmware.
+
+12. Restart the device and verify the touchscreen
+    interface and application functionality.
+
+### Initial Device Setup
+
+After uploading the firmware:
+
+- Configure Wi-Fi through the device settings.
+- Synchronise the clock using NTP or browser-based
+  time synchronisation.
+- Select the preferred local time zone.
+- Configure alarms and display preferences.
+- Insert a FAT32-formatted microSD card if the
+  photo gallery functionality is required.
+
+Weather information is retrieved through the
+connected phone or computer browser rather than
+directly by the ESP32.
+
+Use the local browser interface only on a trusted
+private network, as it uses HTTP rather than HTTPS.
+
+### Hardware Validation Checklist
+
+- [ ] Firmware compiles successfully.
+- [ ] Firmware uploads successfully.
+- [ ] Display initialises correctly.
+- [ ] Touchscreen responds accurately.
+- [ ] Wi-Fi connectivity works.
+- [ ] NTP time synchronisation works.
+- [ ] London and Beijing clocks display correctly.
+- [ ] Alarm and timer functionality works.
+- [ ] Weather information updates correctly.
+- [ ] MicroSD photo gallery works.
+- [ ] RTC time retention is verified.
+- [ ] Independent battery operation is verified.
+- [ ] Custom enclosure assembly is completed.
+
+### Build Validation Status
+
+The original firmware development is completed.
+
+Personal content has been removed from the public
+repository version. This modified version has not
+yet been compiled or revalidated on physical hardware.
+
+The external Arduino ESP32 Core, LVGL library and
+compatible `lv_conf.h` configuration must be provided
+by the development environment.
+
+### Official Hardware Documentation
+
+[Waveshare ESP32-S3-Touch-LCD-2.8B](https://docs.waveshare.com/ESP32-S3-Touch-LCD-2.8B)
+
+
 ## Development Approach
 
 AI tools were used to assist with technical research,
