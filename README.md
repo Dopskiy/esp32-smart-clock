@@ -16,6 +16,17 @@ The project features an interactive desktop device powered by an ESP32-S3 microc
 
 The firmware and enclosure design have been completed. The remaining stage is physical enclosure assembly.
 
+## Prototype photographs
+
+| Touchscreen Interface | Hardware Components |
+|---|---|
+| ![Front view](images/prototype-front.webp) | ![Rear view](images/prototype-back.webp) |
+
+Physical prototype demonstrating the touchscreen
+interface, ESP32-S3 development board and LiPo
+battery integration before final enclosure assembly.
+
+
 ## Hardware Specifications
 
 | Component | Specification |
